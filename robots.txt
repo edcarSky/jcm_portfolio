@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://edcarsky.github.io/jcm_portfolio/sitemap.xml
